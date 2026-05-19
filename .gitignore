@@ -1,0 +1,16 @@
+build/
+dist/
+node_modules/
+.DS_Store
+*.o
+*.a
+*.so
+*.exe
+.env.local
+.vscode/settings.json
+*.user
+*.swp
+.idea/
+cmake-build-debug/
+cmake-build-release/
+frontend/.svelte-kit/
